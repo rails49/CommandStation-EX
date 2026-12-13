@@ -6,7 +6,7 @@ motor drivers, and accepts text commands from throttles, JMRI and serial hosts.
 This glossary fixes the vocabulary used when discussing the station's track
 power, current protection and command protocol. Every entry links to the doc
 that owns it (org
-[ADR-0025](https://github.com/rails49/.github/blob/main/docs/adr/0025-each-fact-has-one-owner-and-an-adr-is-written-after-its-decision-has-run.md)).
+[ADR-0025](https://github.com/rails49/rails49/blob/main/docs/adr/0025-each-fact-has-one-owner-and-an-adr-is-written-after-its-decision-has-run.md)).
 
 ## Language
 
