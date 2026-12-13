@@ -24,10 +24,10 @@ jobs:
         if: hashFiles('pnpm-lock.yaml') != ''
       - name: gate
         run: |
-          cmd=$(sed -n 's/^ci:[[:space:]]*//p' CLAUDE.md 2>/dev/null | head -1)
-          [ -n "$cmd" ] || cmd=$(sed -n 's/^[Gg]ate:[[:space:]]*//p' CLAUDE.md 2>/dev/null | head -1)
+          cmd=$(sed -n 's/^ci:[[:space:]]*//p' AGENTS.md 2>/dev/null | head -1)
+          [ -n "$cmd" ] || cmd=$(sed -n 's/^[Gg]ate:[[:space:]]*//p' AGENTS.md 2>/dev/null | head -1)
           [ -n "$cmd" ] || { [ -x scripts/check.sh ] && cmd=./scripts/check.sh; }
           [ -n "$cmd" ] || { grep -qE '^check:' Makefile 2>/dev/null && cmd="make check"; }
-          [ -n "$cmd" ] || { echo "no ci:/gate: line in CLAUDE.md, no scripts/check.sh, no make check"; exit 1; }
+          [ -n "$cmd" ] || { echo "no ci:/gate: line in AGENTS.md, no scripts/check.sh, no make check"; exit 1; }
           echo "+ $cmd"
           bash -c "$cmd"
